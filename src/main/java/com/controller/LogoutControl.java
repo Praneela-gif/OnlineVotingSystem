@@ -24,6 +24,6 @@ public class LogoutControl extends HttpServlet {
         }
 
         // Redirect to home page (change to your landing page if needed)
-        response.sendRedirect("home.jsp");
+        response.sendRedirect("index.jsp");
     }
 }

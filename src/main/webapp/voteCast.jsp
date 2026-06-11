@@ -60,8 +60,8 @@ if (hasUserVoted == null)
 						<td><%=c.getPartyname()%></td>
 						<td><a href="VoteControl?candidateId=<%=c.getCanditid()%>"
 							class="btn btn-success btn-sm voteBtn"
-							data-cid="<%=c.getCanditid()%>"
-							data-cname="<%=c.getCname()%>"> Vote </a></td>
+							data-cid="<%=c.getCanditid()%>" data-cname="<%=c.getCname()%>">
+								Vote </a></td>
 
 					</tr>
 					<%
@@ -69,7 +69,8 @@ if (hasUserVoted == null)
 					} else {
 					%>
 					<tr>
-						<td colspan="4" class="text-danger fw-bold">There is no Candidate for this constituency</td>
+						<td colspan="4" class="text-danger fw-bold">There is no
+							Candidate for this constituency</td>
 					</tr>
 					<%
 					}

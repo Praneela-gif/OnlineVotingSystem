@@ -169,7 +169,7 @@ a.info-link {
 			</div>
 
 			<div class="col-md-3">
-				<a href="votesPolled.jsp" class="info-link">
+				<a href="VotesPolledControl" class="info-link">
 					<div class="info-box">
 						<i class="bi bi-check-circle-fill fs-1 text-danger"></i>
 						<div class="info-title">votesPolled</div>
@@ -179,7 +179,7 @@ a.info-link {
 			</div>
 
 			<div class="col-md-3">
-				<a href="votingPercentage.jsp" class="info-link">
+				<a href="VotingPercentageControl" class="info-link">
 					<div class="info-box">
 						<i class="bi bi-bar-chart-fill fs-1 text-warning"></i>
 						<div class="info-title">Voters voted %</div>
